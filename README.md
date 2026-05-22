@@ -26,13 +26,13 @@ For convenience, place the access point next to the existing router.
  a. Under Shelf, expand Cables.  
  b.Select Power Adapter, AC to DC.  
  c. From the Selected Component pane:  
-  * Drag the DC power connector to the port on the wireless access point.  
-  * Drag the AC power adapter end to an empty outlet on the wall outlet or the surge protector.  
+   * Drag the DC power connector to the port on the wireless access point.  
+   * Drag the AC power adapter end to an empty outlet on the wall outlet or the surge protector.  
 3. Connect the Ethernet cable to the wireless access point and existing router.  
  a. Under Shelf, select the Cat6a Cable, RJ45 Ethernet cable.  
  b. From the Selected Component pane:  
-  * Drag an RJ45 Ethernet connector to the back of the access point.  
-  * Drag the unconnected RJ45 Ethernet connector to one of the free LAN ports on the router.  
+   * Drag an RJ45 Ethernet connector to the back of the access point.  
+   * Drag the unconnected RJ45 Ethernet connector to one of the free LAN ports on the router.  
 4. Configure the homeowner's laptop to connect to a wireless network.  
  a. From the front of the laptop, slide the wireless switch to the ON position (right) to enable the integrated wireless network interface.  
 5. Configure the homeowner's laptop to connect automatically to the HomeNet-AC wireless network.  
